@@ -1,0 +1,30 @@
+{
+  "customLocalFormatters.formatters": [
+    {
+      "command": "bun fmt --no-script --stdin-filepath \"${file}\"",
+      "languages": [
+        "javascript",
+        "javascriptreact",
+        "typescript",
+        "typescriptreact",
+        "json",
+        "jsonc",
+        "css",
+        "html",
+        "markdown",
+        "yaml",
+        "toml"
+      ]
+    }
+  ],
+  "prettier.enable": false,
+  "editor.defaultFormatter": "jkillian.custom-local-formatters",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": false,
+  "[typescript]": {
+    "editor.defaultFormatter": "jkillian.custom-local-formatters"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "jkillian.custom-local-formatters"
+  }
+}
