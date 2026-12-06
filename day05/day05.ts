@@ -38,5 +38,24 @@ export const day05_1 = (input: string[]): number => {
 };
 
 export const day05_2 = (input: string[]): number => {
-  return 0;
+  const buttons = input[0]!.split(" ");
+  const possibleNumbers = new Set<string>(["0"]);
+
+  const seen = new Set<string>();
+  const queue = buttons.map((button) => ["0", button]);
+  while (queue.length > 0) {
+    const [value, button] = queue.shift()!;
+    seen.add(`${value}:${button}`);
+
+    let newVal = applyButton(value!, button!);
+    if (newVal.length > 4) continue;
+    possibleNumbers.add(newVal);
+    for (const nextButton of buttons) {
+      if (!seen.has(`${newVal}:${nextButton}`)) {
+        queue.push([newVal, nextButton]);
+      }
+    }
+  }
+
+  return Array.from(possibleNumbers).reduce((sum, n) => sum + parseInt(n), 0);
 };

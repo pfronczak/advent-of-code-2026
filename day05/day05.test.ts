@@ -16,6 +16,6 @@ describe("Day 05: Rhythmic Factory", () => {
   });
 
   test("Part 2, puzzle input", async () => {
-    expect(day05_2(await inputFile("input.txt", import.meta.url))).toBe(0);
+    expect(day05_2(await inputFile("input.txt", import.meta.url))).toBe(38115539);
   });
 });
