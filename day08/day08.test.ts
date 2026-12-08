@@ -12,10 +12,10 @@ describe("Day 08: Word Pass", () => {
   });
 
   test("Part 2, example", async () => {
-    expect(day08_2(await inputFile("sample.txt", import.meta.url))).toBe("");
+    expect(day08_2(await inputFile("sample.txt", import.meta.url))).toBe("edebcaac");
   });
 
   test("Part 2, puzzle input", async () => {
-    expect(day08_2(await inputFile("input.txt", import.meta.url))).toBe("");
+    expect(day08_2(await inputFile("input.txt", import.meta.url))).toBe("kfjqgbwnkffwqgbw");
   });
 });
